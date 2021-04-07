@@ -55,10 +55,6 @@ When you run a test on an emulator (or device) via flutter run, and the test pau
 Please try upgrading the json_annotation and/or json_serializable packages to be compatible with each other
 
 
-1. For @Computed property, the caching behaviour is only for notifications and not for the value:
-https://github.com/HomeXLabs/lightning/pull/465
-
-
 1. Terminal command to take a screenshot of android emulator, and place it in your clipboard (may require `brew install xclip` for macOS):
 
 
