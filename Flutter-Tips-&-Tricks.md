@@ -46,6 +46,10 @@ https://api.flutter.dev/flutter/dart-ui/FontWeight-class.html
 <br/>
 
 
+## Flutter Favorite Packages:
+https://pub.dev/flutter/favorites
+https://flutter.dev/docs/development/packages-and-plugins/favorites
+
 ## Notes / Troubleshoot
 
 1. Interactively seeing possible finders when running test on device or emulator:
