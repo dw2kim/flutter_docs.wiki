@@ -51,7 +51,7 @@ https://pub.dev/flutter/favorites
 
 https://flutter.dev/docs/development/packages-and-plugins/favorites
 
-### Android Emulator Screenshots
+## Android Emulator Screenshots
 
 Terminal command to take a screenshot of android emulator, and place it in your clipboard (may require brew install xclip for macOS):
 
