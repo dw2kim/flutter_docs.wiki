@@ -57,7 +57,7 @@ https://flutter.dev/docs/development/packages-and-plugins/favorites
 
 Terminal command to take a screenshot of android emulator, and place it in your clipboard (may require brew install xclip for macOS):
 
-adb shell /system/bin/screencap -p /sdcard/screenshot.png && adb pull /sdcard/screenshot.png ~/Desktop/screenshot.png && xclip -selection clipboard -t image/png -i ~/Desktop/screenshot.png
+`adb shell /system/bin/screencap -p /sdcard/screenshot.png && adb pull /sdcard/screenshot.png ~/Desktop/screenshot.png && xclip -selection clipboard -t image/png -i ~/Desktop/screenshot.png`
 <br/>
 
 
